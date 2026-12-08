@@ -68,6 +68,11 @@ Loose ends carried over from the closed `ai-system` thread `handy-context`
   context caps.
 - The first dictation in a freshly opened browser may miss context.
 
+## Done
+
+- Clipboard copy and a 100-dictation History tab: applied on the Framework
+  2026-10-15 and the Spectre 2026-12-07 (`scripts/configure_handy.py --check` OK).
+
 ## Dead ends and mistakes
 
 - Shift+Left to select the last dictation (2026-10-07): Notepad takes
